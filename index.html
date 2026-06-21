@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>נופש טופז — סוכן וואטסאפ חכם | simplifAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Outfit:wght@600;800&display=swap" onload="this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Outfit:wght@600;800&display=swap"></noscript>
+<style>
+  :root{
+    --bg:#060D1F; --bg2:#0B1530; --card:#0E1A38; --line:#1E2D52;
+    --txt:#EAF0FF; --muted:#9DB0D6; --accent:#4D8EFF; --cta:#FF6F4C; --gold:#F2C14E;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--txt);font-family:'Heebo',sans-serif;line-height:1.7;font-weight:300}
+  h1,h2,h3{font-family:'Outfit','Heebo',sans-serif;font-weight:800;line-height:1.25}
+  .accent{color:var(--accent)} .gold{color:var(--gold)} .cta-c{color:var(--cta)} .muted{color:var(--muted)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+  /* slide */
+  .slide{min-height:100vh;display:flex;flex-direction:column;justify-content:center;
+    padding:56px 0;border-bottom:1px solid var(--line);page-break-after:always;background:var(--bg)}
+  .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;font-size:13px;text-transform:uppercase;margin-bottom:10px}
+  .slide h2{font-size:32px;margin-bottom:8px}
+  .slide .lead{font-size:18px;color:var(--muted);margin-bottom:26px;max-width:680px}
+
+  /* cover */
+  .cover{background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(77,142,255,.20), transparent 60%),
+    radial-gradient(900px 500px at 0% 110%, rgba(255,111,76,.12), transparent 55%), var(--bg)}
+  .logo{font-family:'Outfit';font-weight:800;font-size:22px;letter-spacing:.5px;margin-bottom:40px}
+  .logo span{color:var(--accent)}
+  .cover h1{font-size:50px;margin:18px 0 14px}
+  .cover .sub{font-size:20px;color:var(--muted);max-width:640px}
+  .pill{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;
+    padding:6px 16px;font-size:14px;margin-bottom:8px;font-weight:500}
+  .meta{margin-top:40px;color:var(--muted);font-size:15px}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .card h3{font-size:20px;margin-bottom:10px}
+  .card.good{border-color:var(--accent)} .card.good h3{color:var(--accent)}
+  .card.bad h3{color:var(--cta)}
+  ul{list-style:none} li{padding:7px 0;font-size:15.5px;color:#D6E1FB;border-bottom:1px dashed var(--line)}
+  li:last-child{border-bottom:none}
+  .yes:before{content:"✓ ";color:var(--accent);font-weight:800}
+  .no:before{content:"✕ ";color:var(--cta);font-weight:800}
+
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15.5px}
+  th,td{text-align:right;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--accent);font-weight:700} td{color:#D6E1FB}
+  .num{color:var(--gold);font-weight:700;white-space:nowrap}
+  .same{color:var(--accent);font-weight:700}
+  .diff{color:var(--cta);font-weight:700}
+
+  .note{background:rgba(242,193,78,.08);border:1px solid var(--gold);border-radius:14px;padding:18px;margin-top:20px;font-size:15.5px}
+  .hl{background:rgba(77,142,255,.10);border:1px solid var(--accent);border-radius:14px;padding:18px;margin-top:18px;font-size:16px}
+  .ctaBox{background:linear-gradient(120deg, rgba(77,142,255,.15), rgba(255,111,76,.12));
+    border:1px solid var(--accent);border-radius:18px;padding:34px;text-align:center}
+  .ctaBox h2{font-size:30px;margin-bottom:10px}
+  .big{font-size:30px;font-weight:800;color:var(--gold)}
+  @media (max-width:680px){.grid2{grid-template-columns:1fr}.cover h1{font-size:36px}.slide h2{font-size:26px}}
+  @media print{.slide{min-height:auto;page-break-after:always;padding:40px 0}}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="slide cover">
+  <div class="wrap">
+    <div class="logo">simplif<span>AI</span></div>
+    <span class="pill">סוכן וואטסאפ חכם · אילת</span>
+    <h1>נופש טופז —<br>קונסיירז' חכם שעונה במקומך</h1>
+    <p class="sub">סוכן AI שעונה לפניות בוואטסאפ 24/7, מסנן את הלא-מתאימים, בודק זמינות בזמן אמת, ומעביר אליך רק לידים חמים ומוכנים.</p>
+    <div class="meta">הוכן עבור אודי · נופש טופז אילת · נספח לפגישה</div>
+  </div>
+</section>
+
+<!-- SLIDE 1: SAME BRAIN -->
+<section class="slide">
+  <div class="wrap">
+    <div class="eyebrow">מה שראית בטלגרם = מה שתקבל בוואטסאפ</div>
+    <h2>אותו מוח. שני ערוצים.</h2>
+    <p class="lead">ההדגמה שראית רצה בטלגרם רק כדי להראות לך תוצאה מהר — בלי תהליך אישור רשמי. הסוכן עצמו, ההבנה, איכות העברית והלוגיקה — זהים לחלוטין לגרסה שתעבוד על הוואטסאפ שלך.</p>
+    <table>
+      <tr><th>רכיב</th><th>הדגמה (טלגרם)</th><th>הסופי (וואטסאפ)</th></tr>
+      <tr><td>מודל השפה והבנת העברית</td><td>זהה</td><td class="same">זהה ✓</td></tr>
+      <tr><td>סינון פניות לפי התאמה</td><td>זהה</td><td class="same">זהה ✓</td></tr>
+      <tr><td>בדיקת זמינות בזמן אמת</td><td>זהה</td><td class="same">זהה ✓</td></tr>
+      <tr><td>תמונות אמיתיות של הוילות</td><td>זהה</td><td class="same">זהה ✓</td></tr>
+      <tr><td>העברת ליד חם אליך + רישום CRM</td><td>זהה</td><td class="same">זהה ✓</td></tr>
+      <tr><td>ערוץ ההודעות</td><td>Telegram (חינם, להדגמה)</td><td class="diff">WhatsApp רשמי</td></tr>
+    </table>
+    <div class="hl">בקיצור: ההדגמה היא הוכחה אמיתית 1:1. כשנעלה לאוויר — עוטפים את אותו סוכן בדיוק בערוץ הוואטסאפ הרשמי שלך.</div>
+  </div>
+</section>
+
+<!-- SLIDE 2: COST -->
+<section class="slide">
+  <div class="wrap">
+    <div class="eyebrow">כמה זה עולה לך בחודש</div>
+    <h2>עלות חודשית — שקופה ופשוטה</h2>
+    <p class="lead">העלויות הטכניות נמוכות. במסלול הריטיינר אתה משלם תשלום אחד שכולל הכל — בלי להתעסק בשום דבר טכני.</p>
+    <table>
+      <tr><th>רכיב תפעול</th><th>עלות חודשית</th><th>הערה</th></tr>
+      <tr><td>חיבור וואטסאפ עסקי רשמי (BSP)</td><td class="num">₪80–200</td><td>דמי פלטפורמה קבועים</td></tr>
+      <tr><td>הודעות מטא</td><td class="num">~₪0</td><td>שיחות שירות (לקוח פותח) חינם</td></tr>
+      <tr><td>מנוע ה-AI</td><td class="num">₪10–40</td><td>זול מאוד לפי שימוש</td></tr>
+      <tr><td>אחסון בענן (24/7)</td><td class="num">₪40–100</td><td>אנחנו מקימים ומתחזקים</td></tr>
+      <tr><td><b>סה"כ תשתית</b></td><td class="num">~₪150–350</td><td>—</td></tr>
+    </table>
+    <div class="grid2" style="margin-top:18px">
+      <div class="card"><h3>מסלול חד-פעמי</h3><div class="big">~₪150–350<span style="font-size:15px;color:var(--muted)"> / חודש</span></div><p class="muted" style="margin-top:6px">אתה רוכש את המערכת ונושא בעלויות התשתית ישירות. תחזוקה ושינויים בנפרד.</p></div>
+      <div class="card good"><h3>הקמה + ריטיינר (מומלץ)</h3><div class="big">~₪750–1,200<span style="font-size:15px;color:var(--muted)"> / חודש</span></div><p class="muted" style="margin-top:6px">תשלום אחד שכולל הכל: תשתית, אחסון, ניטור, עדכוני בסיס ידע ותמיכה. אתה לא נוגע בכלום.</p></div>
+    </div>
+    <div class="note">מצדיק את עצמו אם זה חוסך לך שעה–שעתיים ביום על מענה חוזר, ומציל 1–2 הזמנות בחודש שאבדו כי לא ענית בזמן.</div>
+  </div>
+</section>
+
+<!-- SLIDE 3: WHY OUR INFRA -->
+<section class="slide">
+  <div class="wrap">
+    <div class="eyebrow">"אבל אני לא רוצה להשאיר מחשב דלוק"</div>
+    <h2>למה זה רץ אצלנו — ולא על המחשב שלך</h2>
+    <p class="lead">סוכן וואטסאפ אמיתי חייב לרוץ 24/7 בענן, לא על מחשב ביתי. ככה אתה מקבל אורחים גם ב-2 בלילה — בלי לדאוג לכלום.</p>
+    <div class="grid2">
+      <div class="card bad">
+        <h3>על המחשב של אודי</h3>
+        <ul>
+          <li class="no">צריך להישאר דלוק תמיד, בלי sleep או כיבוי</li>
+          <li class="no">אין כתובת אינטרנט קבועה לקבלת הודעות</li>
+          <li class="no">קריסה / עדכון / נפילת אינטרנט = הבוט מת</li>
+          <li class="no">כל הודעה שלא נענתה = ליד שאבד</li>
+        </ul>
+      </div>
+      <div class="card good">
+        <h3>בענן שלנו (מומלץ)</h3>
+        <ul>
+          <li class="yes">רץ 24/7 אוטומטית — תמיד זמין</li>
+          <li class="yes">כתובת קבועה ומאובטחת (SSL)</li>
+          <li class="yes">יציבות גבוהה, גיבוי וניטור</li>
+          <li class="yes">אנחנו מקימים ומתחזקים — אתה לא נוגע</li>
+        </ul>
+      </div>
+    </div>
+    <div class="hl">חשוב לדעת: הוואטסאפ העסקי עצמו לא רץ על טלפון או מחשב — המספר "חי" בענן של מטא. אין שום אפליקציה שצריכה להישאר פתוחה אצלך. אתה פשוט מקבל את הלידים בוואטסאפ, כמו בהדגמה.</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="slide">
+  <div class="wrap">
+    <div class="ctaBox">
+      <h2>הצעד הבא</h2>
+      <p style="font-size:17px;color:#D6E1FB;max-width:620px;margin:0 auto 8px">שיחת אפיון קצרה (30–45 דק') — נמלא את בסיס הידע המדויק של הוילות, נחבר את היומן לזמינות אמיתית, ונעלה לאוויר תוך כשבוע.</p>
+      <p class="muted">simplif<span class="accent">AI</span> · ייעול עסקים ב-AI</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
